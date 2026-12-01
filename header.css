@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Tomorrow:wght@400;500;600;700&family=Oxanium:wght@400;500;600;700;800&display=swap');
+*{
+    margin: 0%;
+    padding: 0%;
+
+}
+body{
+    background-color: #240a34;
+    font-family: 'Tomorrow', sans-serif;
+}
+
+.navbar img{
+ height: 110px;
+ width: 250px;   
+}
+
+.navbar{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #240a34;
+    color: #fff;
+}
+.nav a{
+    color: #a855f7;
+    text-decoration: none;
+    margin-right: 70px;
+    font-size: 18px;
+    
+    
+}
+.nav a:hover{
+    border: 2px solid #a855f7;
+    border-radius: 5px;
+    padding: 10px;
+    
+}
