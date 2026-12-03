@@ -22,6 +22,9 @@ body{
     padding: 10px 20px;
     background-color: #240a34;
     color: #fff;
+    position: fixed;
+    width: 100%;
+    height: 80px;
 }
 .nav a{
     color: #a855f7;
