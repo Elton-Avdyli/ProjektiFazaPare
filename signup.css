@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Tomorrow:wght@400;500;600;700&family=Oxanium:wght@400;500;600;700;800&display=swap');
+
+main {
+    margin: 40px auto;
+}
+
+.form {
+    background-color: white;
+    border-radius: 10px;
+    border: 2px solid #a855f7;
+    width: 350px;
+    height: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.checkbox-label {
+    padding-right: 30px;
+}
+
+label {
+    height: 60px;
+}
+
+.form input[type="text"],
+.form input[type="email"],
+.form input[type="password"] {
+    width: 300px;
+    height: 30px;
+    margin: 5px;
+    border-radius: 5px;
+    border-style: solid #a855f7;
+    padding: 5px;
+}
+
+input {
+    border-style: solid;
+    border-color: #a855f7;
+    font-family: 'Tomorrow';
+}
+
+p {
+    color: rgb(82, 79, 79);
+    text-decoration: wavy;
+    margin-left: 20px;
+    text-align: left;
+}
+
+p a {
+    color: #a855f7;
+    text-decoration: none;
+}
+
+button {
+    width: 315px;
+    height: 40px;
+    background-color: #a855f7;
+    color: rgb(34, 32, 32);
+    border-style: solid;
+    border-color: #a855f7;
+    border-radius: 2px;
+    text-align: center;
+    align-items: center;
+    margin-right: 10x;
+}
