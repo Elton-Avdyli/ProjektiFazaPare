@@ -63,4 +63,12 @@ button {
     text-align: center;
     align-items: center;
     margin-right: 10x;
+    font-family: 'Tomorrow';
+}
+#register a {
+    color: rgb(34, 32, 32);
+    text-decoration: none;
+}
+#register a:hover {
+    color: #121216;
 }
