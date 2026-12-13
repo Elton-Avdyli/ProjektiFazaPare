@@ -125,6 +125,7 @@ td:last-child {
     font-size: 16px;
     color: #d3c3e3;
 }
+
 .side a {
     display: inline-block;
     padding: 14px 32px;
@@ -135,6 +136,40 @@ td:last-child {
     text-decoration: none;
     border-radius: 30px;
 }
+
 .side a:hover {
     background-color: #b774f8;
+}
+
+.badge-icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+
+.star-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+
+.medal {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    vertical-align: middle;
+}
+
+.points-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin-right: 8px;
 }
