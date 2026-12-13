@@ -57,3 +57,29 @@ body {
     border: 1px solid #A855F7;
     border-radius: 20px;
 }
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    padding: 15px;
+    font-size: 18px;
+    text-align: left;
+}
+
+td {
+    padding: 18px 15px;
+    font-size: 18px;
+}
+
+th:first-child,
+td:first-child {
+    width: 80px;
+    text-align: center;
+}
+
+th:last-child,
+td:last-child {
+    width: 120px;
+}
