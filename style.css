@@ -52,3 +52,12 @@ main{
     margin-left: 50px;
 
 }
+#get a{
+    background-color: #a855f7;
+    border: solid 2px #a855f7;
+    color: white;
+    text-decoration: none;
+    }
+#get a:hover{
+    color: #121216;
+}
