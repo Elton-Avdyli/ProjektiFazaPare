@@ -83,3 +83,17 @@ th:last-child,
 td:last-child {
     width: 120px;
 }
+
+.first {
+    background-color: #40165b;
+    color: #ffff;
+    font-weight: 600
+}
+
+.second {
+    background-color: #2f1043;
+}
+
+.third {
+    background-color: #2a0d3b;
+}
