@@ -11,3 +11,13 @@ body {
     color: white;
     font-family: 'Tomorrow', sans-serif;
 }
+
+.page {
+    width: 90%;
+    margin: auto;
+}
+
+.top {
+    text-align: center;
+    padding-top: 40px;
+}
