@@ -72,3 +72,10 @@ button{
 #register{
     color:rgb(48, 47, 47)
 }
+#register a{
+    color:rgb(48, 47, 47);
+    text-decoration: none;
+}
+#register a:hover{
+    color: #121216;
+}
