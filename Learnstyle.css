@@ -11,3 +11,17 @@ body {
     color: white;
     font-family: 'Tomorrow', sans-serif;
 }
+.explore {
+    text-align: center;
+    padding: 40px 0 60px;
+}
+
+.explore h1 {
+    font-size: 48px;
+    margin-bottom: 50px;
+    font-family: 'Tomorrow', sans-serif;
+}
+
+.explore h1 span {
+    color: #A855F7;
+}
